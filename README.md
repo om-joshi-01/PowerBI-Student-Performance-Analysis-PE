@@ -1,13 +1,12 @@
 
-
 # 🎓 Student Performance Dashboard
 
 
 ## 📸 Dashboard Preview
 
-![Student Performance Dashboard](./assets/student-performance-dashboard.png)
+<img width="2688" height="1512" alt="clean_Gemini_Generated_Image (33)" src="https://github.com/user-attachments/assets/1daa2247-dc4a-47a4-ba0f-30b6e3d4f0bc" />
 
-> **Asset path:** Save the screenshot as `assets/student-performance-dashboard.png`, relative to this README. File names are case-sensitive on GitHub.
+
 
 ---
 
